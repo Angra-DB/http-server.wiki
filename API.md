@@ -25,6 +25,6 @@
 * Returns: ok
 
 #### Creates a document 
-* URI: /document/<db_name>
+* URI: /db/<db_name>/doc
 * Payload: a document
 * Returns: ok
