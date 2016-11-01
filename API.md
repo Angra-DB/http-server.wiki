@@ -6,6 +6,25 @@
 * URI: /
 * Returns: a list of all available databases
 
-### ????
-* URI: /<db>
-* Returns: 
+### DB Info 
+* URI: /db/<db_name>/info
+* Returns: size, number of documents, and so on
+
+### List all documents of a DB
+* URI: /db/<db_name>
+* Returns: all documents 
+
+### Returns a document with Id
+* URI: /db/<db_name>/<key>
+* Returns: a document
+
+### POST operations
+
+#### Creates a database 
+* URI: /db/<db_name>
+* Returns: ok
+
+#### Creates a document 
+* URI: /document/<db_name>
+* Payload: a document
+* Returns: ok
