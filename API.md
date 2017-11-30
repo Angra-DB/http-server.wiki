@@ -25,7 +25,8 @@
 ### POST operations
 
 #### Creates a database 
-* URI: /db/**&lt;db_name&gt;**
+* URI: /db/create
+* Payload: db_name
 * Returns: ok
 
 #### Creates a document 
